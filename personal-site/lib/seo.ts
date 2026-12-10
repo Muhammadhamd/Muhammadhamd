@@ -50,6 +50,7 @@ export function pageMetadata({
   ogTag,
   publishedTime,
   modifiedTime,
+  locale,
 }: {
   title: string;
   description: string;
@@ -61,6 +62,8 @@ export function pageMetadata({
   // author, which social scrapers and AI crawlers use as freshness signals.
   publishedTime?: string;
   modifiedTime?: string;
+  // OpenGraph locale for non-English pages, e.g. "fr_FR".
+  locale?: string;
 }): Metadata {
   const url = absUrl(path);
   const card = ogTitle ?? cardTitle(title);
@@ -75,6 +78,7 @@ export function pageMetadata({
       url,
       siteName: "Muhammad Hamd",
       type,
+      ...(locale ? { locale } : {}),
       images: [{ url: img, width: 1200, height: 630, alt: card }],
       ...(type === "article" && publishedTime
         ? { publishedTime, modifiedTime: modifiedTime ?? publishedTime, authors: [absUrl("/about")] }
@@ -129,9 +133,9 @@ const workSeo: Record<string, { title: string; description: string }> = {
       "Muhammad Hamd is a Full-stack AI Engineer at MindKeepr in Tallinn, Estonia, where he architects agentic AI knowledge-retention systems with RAG, LLMs, and vector embeddings.",
   },
   watbot: {
-    title: "WatBot: WhatsApp AI Automation Built in Go | Muhammad Hamd",
+    title: "WatBot: WhatsApp AI Chatbot for Support & Sales (Case Study) | Muhammad Hamd",
     description:
-      "WatBot is a WhatsApp AI customer-support automation platform that Muhammad Hamd built in Go with whatsmeow, OpenAI, and a React dashboard. He is the founder and software engineer.",
+      "How WatBot works: a WhatsApp AI bot that answers customer questions 24/7 and hands off to a human when needed. See the architecture (Go, whatsmeow, OpenAI, React) from its founder.",
   },
   cubitrek: {
     title: "Cubitrek: Agentic AI Engineer & Full-stack Developer | Muhammad Hamd",
@@ -144,9 +148,9 @@ const workSeo: Record<string, { title: string; description: string }> = {
       "Asmara.AI is an AI-native automation product that Muhammad Hamd worked on as a full-stack engineer, focused on LLM orchestration and intelligent business workflow automation.",
   },
   selfbrand: {
-    title: "SelfBrand.app: Founder & AI Personal-Branding SaaS | Muhammad Hamd",
+    title: "SelfBrand.app: AI Personal Branding Tool for Founders (Case Study) | Muhammad Hamd",
     description:
-      "SelfBrand.app is an AI personal-branding SaaS founded by Muhammad Hamd that automates roughly 80% of content and positioning for founders and professionals using LLMs.",
+      "SelfBrand.app turns a founder's expertise into ready-to-post content and positioning, drafting the routine work of personal branding with LLMs so founders review instead of write. How it was built, by its founder.",
   },
   "vative-apps": {
     title: "VativeApps: Node.js Backend Engineer (APIs & WebSockets) | Muhammad Hamd",
