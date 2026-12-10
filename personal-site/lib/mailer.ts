@@ -35,11 +35,22 @@ export function isMailerConfigured(): boolean {
 }
 
 export interface Lead {
+  /** May be empty: a lead is valid with just a way to reach them. */
   name: string;
-  email: string;
+  /** At least one of email / phone is always set (enforced by capture_lead). */
+  email?: string;
+  phone?: string;
   intent: string;
+  /** Page the visitor was on when the lead was captured. */
   page?: string;
+  /** Rough location from the host's geo headers, when available. */
+  location?: string;
+  /** The whole chat so far, so a thin lead still has context. */
+  transcript?: string;
 }
+
+const esc = (s: string) =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 /**
  * Email a captured lead to the owner. Returns true if actually sent.
@@ -54,28 +65,52 @@ export async function sendLeadEmail(lead: Lead): Promise<boolean> {
 
   const to = process.env.LEAD_TO_EMAIL || process.env.GMAIL_USER!;
   const from = process.env.LEAD_FROM_EMAIL || process.env.GMAIL_USER!;
-  const safe = (s: string) =>
-    s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const who = lead.name || lead.email || lead.phone || "website visitor";
+  const waDigits = lead.phone?.replace(/\D/g, "");
+
+  const row = (label: string, value?: string) =>
+    value ? `${(label + ":").padEnd(10)}${value}\n` : "";
+  const htmlRow = (label: string, valueHtml?: string) =>
+    valueHtml ? `<p style="margin:0 0 4px"><b>${label}:</b> ${valueHtml}</p>` : "";
 
   try {
     await transport.sendMail({
       from: `"Hamd's AI twin" <${from}>`,
       to,
-      replyTo: lead.email, // reply goes straight to the visitor
-      subject: `New lead from the site: ${lead.name}`,
+      // Reply goes straight to the visitor when they gave an email.
+      ...(lead.email ? { replyTo: lead.email } : {}),
+      subject: `New lead from the site: ${who}`,
       text:
         `New lead captured by the chatbot\n\n` +
-        `Name:   ${lead.name}\n` +
-        `Email:  ${lead.email}\n` +
-        (lead.page ? `Page:   ${lead.page}\n` : "") +
-        `\nWhat they need:\n${lead.intent}\n`,
+        row("Name", lead.name || "(not given)") +
+        row("Email", lead.email) +
+        row("Phone", lead.phone) +
+        row("Page", lead.page) +
+        row("Location", lead.location) +
+        `\nWhat they need:\n${lead.intent}\n` +
+        (lead.transcript ? `\n── Full conversation ──\n\n${lead.transcript}\n` : ""),
       html:
         `<h2 style="margin:0 0 12px">New lead from the site</h2>` +
-        `<p style="margin:0 0 4px"><b>Name:</b> ${safe(lead.name)}</p>` +
-        `<p style="margin:0 0 4px"><b>Email:</b> <a href="mailto:${safe(lead.email)}">${safe(lead.email)}</a></p>` +
-        (lead.page ? `<p style="margin:0 0 4px"><b>Page:</b> ${safe(lead.page)}</p>` : "") +
+        htmlRow("Name", esc(lead.name || "(not given)")) +
+        htmlRow(
+          "Email",
+          lead.email ? `<a href="mailto:${esc(lead.email)}">${esc(lead.email)}</a>` : undefined
+        ) +
+        htmlRow(
+          "Phone",
+          lead.phone
+            ? `${esc(lead.phone)}` +
+                (waDigits ? ` (<a href="https://wa.me/${waDigits}">WhatsApp</a>)` : "")
+            : undefined
+        ) +
+        htmlRow("Page", lead.page ? esc(lead.page) : undefined) +
+        htmlRow("Location", lead.location ? esc(lead.location) : undefined) +
         `<p style="margin:12px 0 4px"><b>What they need:</b></p>` +
-        `<p style="margin:0;white-space:pre-wrap">${safe(lead.intent)}</p>`,
+        `<p style="margin:0;white-space:pre-wrap">${esc(lead.intent)}</p>` +
+        (lead.transcript
+          ? `<h3 style="margin:20px 0 8px">Full conversation</h3>` +
+            `<div style="margin:0;padding:12px;background:#f6f5fb;border:1px solid #ddd;border-radius:6px;white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;line-height:1.5">${esc(lead.transcript)}</div>`
+          : ""),
     });
     return true;
   } catch (err) {

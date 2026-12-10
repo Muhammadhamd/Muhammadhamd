@@ -253,8 +253,11 @@ export default function AIAssistant({ profile, onClose }: AIAssistantProps) {
 
                   // Lead capture renders a one-tap "Email Hamd" card that opens
                   // Gmail compose pre-filled (the server already auto-emails it).
+                  // A rejected capture (no real contact yet) shows nothing: the
+                  // bot just asks for their email instead.
                   if (name === "capture_lead" && done) {
-                    const o = part.output as { gmailUrl?: string; name?: string };
+                    const o = part.output as { captured?: boolean; gmailUrl?: string };
+                    if (!o?.captured || !o.gmailUrl) return null;
                     return (
                       <a
                         key={i}

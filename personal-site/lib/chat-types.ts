@@ -25,16 +25,20 @@ export type ChatTools = {
     output: { ok: boolean };
   };
   capture_lead: {
-    input: { name: string; email: string; intent: string };
-    output: {
-      captured: boolean;
-      emailed?: boolean;
-      name: string;
-      email: string;
-      intent: string;
-      gmailUrl: string;
-      to: string;
-    };
+    input: { name?: string; email?: string; phone?: string; intent: string };
+    // Rejected (no real contact typed yet) or captured.
+    output:
+      | { captured: false; error: string }
+      | {
+          captured: true;
+          emailed: boolean;
+          name: string;
+          email: string;
+          phone: string;
+          intent: string;
+          gmailUrl: string;
+          to: string;
+        };
   };
   schedule_meeting: {
     input: { reason: string };
