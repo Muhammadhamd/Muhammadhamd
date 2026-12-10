@@ -490,12 +490,12 @@ export default function HomeClient() {
                         </div>
                       </div>
 
-                      {/* AI Visibility Stat with raw clean layout */}
+                      {/* AI crawler visits (from the site's crawl-bot logs) */}
                       <div className="flex items-center gap-3">
                         <Sparkles className="w-8 h-8 text-[#7c3bed] shrink-0" />
                         <div className="text-left">
                           <p className="text-2xl font-black text-zinc-950 tracking-tight leading-none">2,300+</p>
-                          <p className="text-[10px] font-black text-zinc-400 uppercase tracking-widest mt-1 leading-none">AI Visibility</p>
+                          <p className="text-[10px] font-black text-zinc-400 uppercase tracking-widest mt-1 leading-none">AI Crawler Visits</p>
                         </div>
                       </div>
                     </div>
@@ -579,7 +579,7 @@ export default function HomeClient() {
                     <div className="p-4 bg-violet-50/60 border border-violet-200/60 rounded-2xl max-w-[580px]">
                       <p className="text-xs font-extrabold text-[#7c3bed] mb-1 uppercase tracking-wider">The Engineering Core</p>
                       <p className="text-sm font-semibold text-zinc-700 leading-relaxed">
-                        Scalable automation is built using compiled Go modules and robust queue messaging to ensure zero data-loss pipelines.
+                        Automation is built with compiled Go services and queued messaging, so a failed step is retried instead of silently dropped.
                       </p>
                     </div>
                   </motion.div>
@@ -1021,6 +1021,26 @@ export default function HomeClient() {
                   AI Consultant in the US
                 </Link>
               </li>
+              <li>
+                <Link href="/hire-offshore-ai-engineer" className="text-zinc-500 hover:text-[#7c3bed] no-underline transition-colors">
+                  Hire an Offshore AI Engineer
+                </Link>
+              </li>
+              <li>
+                <Link href="/ai-automation-europe" className="text-zinc-500 hover:text-[#7c3bed] no-underline transition-colors">
+                  AI Automation in Europe
+                </Link>
+              </li>
+              <li>
+                <Link href="/ai-automation-singapore" className="text-zinc-500 hover:text-[#7c3bed] no-underline transition-colors">
+                  AI Agents in Singapore
+                </Link>
+              </li>
+              <li>
+                <Link href="/ai-automation-new-zealand" className="text-zinc-500 hover:text-[#7c3bed] no-underline transition-colors">
+                  AI Automation in New Zealand
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -1048,6 +1068,17 @@ export default function HomeClient() {
           <Link href="/ai-automation-middle-east" className="no-underline hover:text-[#7c3bed]">Middle East</Link>
           <Link href="/ai-automation-consultant-uk" className="no-underline hover:text-[#7c3bed]">UK</Link>
           <Link href="/ai-automation-consultant-usa" className="no-underline hover:text-[#7c3bed]">US</Link>
+          <Link href="/hire-offshore-ai-engineer" className="no-underline hover:text-[#7c3bed]">Offshore</Link>
+          <Link href="/ai-automation-europe" className="no-underline hover:text-[#7c3bed]">Europe</Link>
+          <Link href="/ai-automation-norway" className="no-underline hover:text-[#7c3bed]">Norway</Link>
+          <Link href="/ai-automation-finland" className="no-underline hover:text-[#7c3bed]">Finland</Link>
+          <Link href="/ai-automation-ireland" className="no-underline hover:text-[#7c3bed]">Ireland</Link>
+          <Link href="/automatisation-ia-france" className="no-underline hover:text-[#7c3bed]">France</Link>
+          <Link href="/ai-automation-austria" className="no-underline hover:text-[#7c3bed]">Austria</Link>
+          <Link href="/ai-automation-czech-republic" className="no-underline hover:text-[#7c3bed]">Czechia</Link>
+          <Link href="/ai-automation-portugal" className="no-underline hover:text-[#7c3bed]">Portugal</Link>
+          <Link href="/ai-automation-singapore" className="no-underline hover:text-[#7c3bed]">Singapore</Link>
+          <Link href="/ai-automation-new-zealand" className="no-underline hover:text-[#7c3bed]">New Zealand</Link>
           <Link href="/services" className="no-underline hover:text-[#7c3bed]">Services</Link>
           <Link href="/blog" className="no-underline hover:text-[#7c3bed]">Blog</Link>
           <Link href="/uses" className="no-underline hover:text-[#7c3bed]">Uses</Link>

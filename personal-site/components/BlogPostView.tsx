@@ -28,6 +28,8 @@ function estimateWordCount(post: Post): number {
       words += b.text.trim().split(/\s+/).filter(Boolean).length;
     } else if (b.t === "ul" || b.t === "ol") {
       for (const item of b.items) words += item.trim().split(/\s+/).filter(Boolean).length;
+    } else if (b.t === "table") {
+      for (const row of b.rows) for (const cell of row) words += cell.trim().split(/\s+/).filter(Boolean).length;
     }
   }
   return words;
@@ -92,6 +94,65 @@ function Prose({ post }: { post: Post }) {
               >
                 {block.text}
               </blockquote>
+            );
+          case "table":
+            return (
+              <div
+                key={i}
+                className="mt-6 overflow-x-auto rounded-2xl border-2 border-zinc-950 bg-white shadow-[4px_4px_0px_0px_rgba(24,24,27,1)]"
+              >
+                <table className="w-full min-w-[520px] border-collapse text-left text-[14px]">
+                  <thead>
+                    <tr className="bg-zinc-950 text-white">
+                      {block.head.map((h, j) => (
+                        <th key={j} scope="col" className="px-4 py-3 font-display font-bold">
+                          {h}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {block.rows.map((row, r) => (
+                      <tr key={r} className="border-t-2 border-zinc-100">
+                        {row.map((cell, c) =>
+                          c === 0 ? (
+                            <th key={c} scope="row" className="px-4 py-3 font-semibold text-zinc-950">
+                              {cell}
+                            </th>
+                          ) : (
+                            <td key={c} className="px-4 py-3 text-zinc-700">
+                              {cell}
+                            </td>
+                          ),
+                        )}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+                {block.caption && (
+                  <p className="border-t-2 border-zinc-100 px-4 py-3 text-[13px] text-zinc-500">{block.caption}</p>
+                )}
+              </div>
+            );
+          case "sources":
+            return (
+              <div key={i} className="mt-10 rounded-2xl border-2 border-zinc-100 bg-white p-5">
+                <p className="font-display text-[15px] font-bold text-zinc-950">Sources</p>
+                <ul className="mt-2 space-y-1.5 text-[14px] text-zinc-600">
+                  {block.items.map((src) => (
+                    <li key={src.href}>
+                      <a
+                        href={src.href}
+                        target="_blank"
+                        rel="noopener"
+                        className="underline decoration-zinc-300 underline-offset-2 hover:text-[#7c3bed]"
+                      >
+                        {src.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             );
           case "code":
             return (

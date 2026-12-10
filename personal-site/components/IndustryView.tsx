@@ -108,6 +108,31 @@ export default function IndustryView({ industry }: { industry: Industry }) {
             <ArrowRight size={16} /> {industry.proof.label}
           </Link>
         </div>
+        {industry.references && industry.references.length > 0 && (
+          <div className="mt-8">
+            <p className="font-display text-[13px] font-bold uppercase tracking-widest text-zinc-400">Teams I have built for</p>
+            <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+              {industry.references.map((r) => (
+                <li key={r.name} className="rounded-2xl border-2 border-zinc-100 bg-white p-4">
+                  <p className="font-display text-[15px] font-bold text-zinc-950">{r.name}</p>
+                  {r.note && <p className="mt-1 text-[13.5px] leading-snug text-zinc-600">{r.note}</p>}
+                  <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[13.5px] font-semibold">
+                    {r.caseStudy && (
+                      <Link href={r.caseStudy} className="text-[#7c3bed] no-underline hover:underline">
+                        Case study
+                      </Link>
+                    )}
+                    {r.site && (
+                      <a href={r.site} target="_blank" rel="noopener" className="text-zinc-500 hover:text-[#7c3bed]">
+                        {r.site.replace(/^https?:\/\//, "")}
+                      </a>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           {industry.services.map((s) => (
             <Link

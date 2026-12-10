@@ -106,7 +106,7 @@ export const automationPosts: Post[] = [
     body: [
       { t: "p", text: "For a huge number of businesses in Pakistan, the MENA region, and South Asia, WhatsApp is the main way customers get in touch. Most of those conversations are still handled by hand, which means slow replies, missed sales, and overworked support teams. AI automation fixes that when it is done well. I founded WatBot, a WhatsApp AI automation platform, so this guide is about what actually works, and what to watch out for." },
       { t: "h2", text: "What WhatsApp AI automation actually does" },
-      { t: "p", text: "At its core, WhatsApp AI automation reads an incoming message, understands what the customer wants, and responds appropriately, all without a person typing the reply. For the common questions that make up most of the volume, like hours, pricing, order status, and basic support, the AI can answer instantly and correctly. That frees your team to handle the conversations that genuinely need a human, and it gives customers a fast reply at any hour." },
+      { t: "p", text: "At its core, WhatsApp AI automation reads an incoming message, understands what the customer wants, and responds appropriately, all without a person typing the reply. For the common questions that make up most of the volume, like hours, pricing, order status, and basic support, the AI can answer instantly from your own information, and anything it is unsure about goes to a person. That frees your team to handle the conversations that genuinely need a human, and it gives customers a fast reply at any hour." },
       { t: "h2", text: "How the connection works" },
       { t: "p", text: "There are two main ways to connect AI to WhatsApp. The first is the official WhatsApp Business API, which is the compliant route for sending and receiving messages at scale through an approved provider. The second is a direct integration with the WhatsApp Web protocol, which is the approach behind WatBot's core engine, built in Go using the whatsmeow library. Each has trade-offs around scale, compliance, and cost, and the right one depends on your volume and your requirements. The conversational intelligence in both cases comes from a language model that interprets the message and produces the reply." },
       { t: "h2", text: "Grounding replies so they are actually correct" },
@@ -122,7 +122,7 @@ export const automationPosts: Post[] = [
       ] },
       { t: "p", text: "With those in place, automation improves response time and sales without putting your reputation at risk." },
       { t: "h2", text: "Why this matters most locally" },
-      { t: "p", text: "Because WhatsApp dominates business messaging across Pakistan and the wider region, automating it has an outsized effect here compared to markets where email or web chat lead. A business that answers instantly on WhatsApp, day or night, has a real edge over one that replies hours later. That is the opportunity, and it is exactly the problem I built WatBot to solve. If you want to automate WhatsApp for your support or sales, I can build it around your real conversations and your real boundaries." },
+      { t: "p", text: "Because WhatsApp is one of the main ways customers message businesses across Pakistan and the Gulf, automating it has an outsized effect here compared to markets where email or web chat lead. A business that answers on WhatsApp within a minute, day or night, gives the customer an answer while they are still deciding, rather than hours later when they may have messaged a competitor. That is the opportunity, and it is exactly the problem I built WatBot to solve. If you want to automate WhatsApp for your support or sales, I can build it around your real conversations and your real boundaries." },
     ],
     faqs: [
       { q: "How does WhatsApp business automation with AI work?", a: "AI reads an incoming WhatsApp message, understands the customer's intent, and replies, grounded in your real product and policy information. It handles common questions instantly and hands off to a human for anything that needs one." },
@@ -153,7 +153,7 @@ export const automationPosts: Post[] = [
       { t: "p", text: "AI automation pays back in a few concrete ways, not in vague transformation." },
       { t: "ul", items: [
         "Hours saved: work that took a person hours now runs on its own, freeing that time for higher-value work.",
-        "Faster response: leads get followed up and customers get answered in seconds instead of hours, which directly affects sales.",
+        "Faster response: leads get followed up and customers get answered in seconds instead of hours, which helps keep interested buyers from going cold. Compare response time and conversion rate before and after to see the effect for your business.",
         "Fewer errors: a consistent system makes fewer mistakes than a tired person doing repetitive data work.",
         "Scale without headcount: volume can grow without hiring proportionally, because the system absorbs the repetitive load.",
       ] },
@@ -166,12 +166,12 @@ export const automationPosts: Post[] = [
       { t: "h2", text: "Where the return is weakest" },
       { t: "p", text: "Automation returns the least when it is applied to a task that is rare, constantly changing, or poorly understood. If a job happens twice a year, automating it rarely pays for the build. If nobody can describe the process clearly, the automation will be fragile. The strongest ROI comes from frequent, rule-based, well-understood work, which is exactly where I steer clients first." },
       { t: "h2", text: "A realistic example" },
-      { t: "p", text: "Take lead follow-up. If a small team spends ten hours a week writing and sending follow-ups, and an AI automation handles most of that, you recover a large share of those hours every week, every week, indefinitely. Add the deals saved by faster response, and the build pays for itself quickly. The numbers are unglamorous, repeatable, and real." },
+      { t: "p", text: "Take lead follow-up. If a small team spends ten hours a week writing and sending follow-ups, and an AI automation handles most of that, you recover a large share of those hours every week for as long as it runs. Multiply the hours recovered by what that time costs you, add any deals you can trace to faster replies, and compare the total with the build and running costs. If the first number is bigger, the automation is paying for itself, and you have the figures to prove it." },
       { t: "p", text: "If you want a straight answer on whether automating a specific task is worth it, tell me the task and your current numbers. I will tell you honestly what the return looks like and whether it is worth building." },
     ],
     faqs: [
       { q: "What is the ROI of AI automation?", a: "The return comes from hours saved, faster response times, fewer errors, and the ability to scale without adding headcount. For frequent, rule-based tasks it is strong, because the savings repeat every week while the cost is mostly one build." },
-      { q: "How long until AI automation pays off?", a: "A focused automation is often live within a couple of weeks and saves time immediately, with the larger return compounding over the following months as it runs continuously and expands to nearby tasks." },
+      { q: "How long until AI automation pays off?", a: "A focused automation is often live within a couple of weeks and starts saving time once it runs. How quickly it pays back depends on how often the task happens and what that time costs you, which is why I set a baseline before building, so the payback can be measured rather than guessed." },
       { q: "What are the ongoing costs of AI automation?", a: "Mainly the AI provider usage, hosting, and occasional maintenance as your tools and needs change. These are usually modest next to the labor saved, but they should be counted honestly in the ROI math." },
       { q: "How do I measure automation ROI?", a: "Set a baseline before automating: hours the task takes, response time, and error rate. After it runs, compare against that baseline. Hours saved multiplied by the cost of that time gives a concrete return number." },
     ],

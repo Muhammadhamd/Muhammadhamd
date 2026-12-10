@@ -25,8 +25,8 @@ export const works: WorkItem[] = [
     stack: ["Python", "Agentic AI", "LLMs", "RAG", "Vector Embeddings"],
     description: [
       "Leading the development of advanced AI-powered knowledge retention systems designed to help organizations seamlessly capture, structure, and deploy their internal knowledge at an enterprise scale.",
-      "Architecting and deploying complex agentic AI pipelines that proactively surface the most relevant information exactly when users need it. This system significantly reduces the time required to onboard new team members and actively prevents critical institutional knowledge from being lost during employee transitions.",
-      "Engineering solutions across the entire technical stack, from integrating large language models and building robust backend APIs to designing intuitive product interfaces. A major priority in this role is ensuring that all AI behaviors are completely reliable, highly predictable, and safe for mission-critical production environments.",
+      "Architecting and deploying complex agentic AI pipelines that proactively surface the most relevant information exactly when users need it. The system is designed to shorten onboarding, because new team members can ask questions and get answers sourced from internal documents, and to keep institutional knowledge available when people leave.",
+      "Engineering solutions across the entire technical stack, from integrating large language models and building robust backend APIs to designing intuitive product interfaces. A major priority in this role is making AI behavior reliable, predictable, and safe for production, through guardrails, evaluation, and monitoring.",
     ],
     logo: "/work-logos/mindkeeprlogo.png",
   },
@@ -92,7 +92,7 @@ export const works: WorkItem[] = [
     stack: ["Next.js", "OpenAI API", "Tailwind CSS", "TypeScript"],
     description: [
       "Founded and developed SelfBrand.app, an innovative personal branding software-as-a-service platform. The system leverages AI to autonomously generate approximately eighty percent of the required output, including core brand positioning, daily content, social media presence, and long-term authority-building strategies.",
-      "The platform is strategically targeted at busy founders, high-level service providers, and industry professionals. It provides them with a highly consistent and credible personal brand presence without requiring the massive financial overhead typically associated with hiring dedicated ghostwriters or specialized content marketing agencies.",
+      "The platform is strategically targeted at busy founders, high-level service providers, and industry professionals. It provides them with a highly consistent and credible personal brand presence without the ongoing cost of a dedicated ghostwriter or content agency.",
       "While the product competes directionally with existing AI content generation tools, social media schedulers, and traditional ghostwriting platforms, it strongly differentiates itself by offering a much deeper, highly customized layer of personal positioning and strategic brand planning.",
     ],
     logo: "/work-logos/selfbrand logo.png",

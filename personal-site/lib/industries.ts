@@ -11,6 +11,8 @@ export type Industry = {
   useCases: { title: string; body: string }[];
   workflow: string[]; // "what I'd automate first", ordered
   proof: { label: string; href: string };
+  // Optional client references: an internal case-study link and/or the client's own site.
+  references?: { name: string; note?: string; caseStudy?: string; site?: string }[];
   services: { label: string; href: string }[];
   faqs: Faq[];
 };
@@ -48,7 +50,7 @@ export const industries: Industry[] = [
     ],
     workflow: [
       "Map your busiest message types, usually orders, timings, and delivery questions, and automate those first.",
-      "Connect the bot to your menu and booking calendar so answers and orders are always current.",
+      "Connect the bot to your menu and booking calendar so answers and orders come from what is in your system at that moment, and anything the bot cannot confirm goes to your staff.",
       "Set the human handoff rules, so anything sensitive or unusual reaches your team with full context.",
       "Launch on WhatsApp, watch real conversations, and tune the bot from what customers actually ask.",
     ],
@@ -73,7 +75,7 @@ export const industries: Industry[] = [
       },
       {
         q: "How much does restaurant AI automation cost?",
-        a: "My work runs $50 to $120 per hour, with fixed quotes for well-defined builds. A first WhatsApp ordering and FAQ bot is often live within a couple of weeks, so the initial project stays small and pays back quickly during the rush.",
+        a: "I quote a fixed price for each well-defined build after a short call. A first WhatsApp ordering and FAQ bot is often live within a couple of weeks, so the initial project stays small and pays back quickly during the rush.",
       },
     ],
   },
@@ -114,6 +116,11 @@ export const industries: Industry[] = [
       "Hand you clean documentation, so your team runs it day to day and I stay on only for new builds.",
     ],
     proof: { label: "See SelfBrand.app, my AI content product", href: "/work/selfbrand" },
+    references: [
+      { name: "SwiftWire", note: "Wallet, transfer, and payout flows", caseStudy: "/case-studies/swiftwire", site: "https://swiftwire.com" },
+      { name: "Cubitrek", note: "Agentic AI workflows and Google Ads API data work", caseStudy: "/work/cubitrek", site: "https://cubitrek.com" },
+      { name: "Denim600", site: "https://denim600.com" },
+    ],
     services: [
       { label: "AI Workflow Automation", href: "/services/ai-automation" },
       { label: "CRM Automation", href: "/services/crm-automation" },
@@ -134,7 +141,7 @@ export const industries: Industry[] = [
       },
       {
         q: "How does pricing work for agency partnerships?",
-        a: "My work runs $50 to $120 per hour, with fixed quotes per build, and many agencies keep me on a light retainer for ongoing projects. You mark up the work to your client as you see fit.",
+        a: "I price each build with a fixed quote, and many agencies keep me on a light retainer for ongoing projects. You mark up the work to your client as you see fit.",
       },
     ],
   },
@@ -153,7 +160,7 @@ export const industries: Industry[] = [
     useCases: [
       {
         title: "Appointment reminders & scheduling",
-        body: "Automated WhatsApp and SMS reminders that cut no-shows, plus booking and rescheduling against your calendar, so the front desk is not on the phone all day.",
+        body: "Automated WhatsApp and SMS reminders that help reduce no-shows by giving patients a reminder and a one-tap way to reschedule, plus booking and rescheduling against your calendar, so the front desk is not on the phone all day.",
       },
       {
         title: "Patient intake on WhatsApp",
@@ -169,7 +176,7 @@ export const industries: Industry[] = [
       },
     ],
     workflow: [
-      "Start with no-shows. Automated appointment reminders are the fastest, safest win and pay for themselves quickly.",
+      "Start with no-shows. Appointment reminders are simple to build and low-risk, and you can compare your no-show rate before and after to see whether they are worth it.",
       "Move routine WhatsApp questions and intake to an assistant, so the front desk handles exceptions, not repetition.",
       "Set strict human-in-the-loop rules, so anything clinical or sensitive always reaches a person with full context.",
       "Keep data controlled, with options to run on your own infrastructure, and review outputs before they are trusted.",
@@ -195,7 +202,7 @@ export const industries: Industry[] = [
       },
       {
         q: "What does clinic automation cost?",
-        a: "My work runs $50 to $120 per hour, with fixed quotes for well-defined builds. A first system such as automated appointment reminders and WhatsApp intake is often live within a couple of weeks and pays back quickly by cutting no-shows and front-desk load.",
+        a: "I quote a fixed price for each well-defined build after a short call. A first system such as automated appointment reminders and WhatsApp intake is often live within a couple of weeks and pays back quickly by cutting no-shows and front-desk load.",
       },
     ],
   },
@@ -209,7 +216,7 @@ export const industries: Industry[] = [
     tagline: "Answer, confirm, and recover sales automatically",
     intro: [
       "I'm Muhammad Hamd, an AI and automation engineer based in Karachi, Pakistan, and I build AI systems that handle the repetitive customer messages and follow-ups that eat an online store's time. Most stores answer the same questions all day, chase abandoned carts by hand, and lose orders to slow replies, and all of that can run on its own.",
-      "I founded WatBot, a WhatsApp AI platform, which matters for e-commerce in markets like Pakistan and the Gulf where a large share of orders run on cash on delivery and get confirmed over WhatsApp. I build the conversational flows that confirm those orders, cut fake COD orders, and answer product questions grounded in your real catalog.",
+      "I founded WatBot, a WhatsApp AI platform, which matters for e-commerce in markets like Pakistan and the Gulf where many orders are paid cash on delivery and confirmed over WhatsApp. I build the conversational flows that confirm those orders, cut fake COD orders, and answer product questions grounded in your real catalog.",
     ],
     useCases: [
       {
@@ -231,8 +238,8 @@ export const industries: Industry[] = [
     ],
     workflow: [
       "Start with the message you send most, usually order status and COD confirmation, and automate those first.",
-      "Connect the bot to your store data and catalog so answers and confirmations are always accurate.",
-      "Add abandoned-cart follow-ups on WhatsApp, where open rates are far higher than email.",
+      "Connect the bot to your store data and catalog so answers and confirmations come from live store data, and anything the bot cannot verify goes to a person.",
+      "Add abandoned-cart follow-ups on WhatsApp, where customers already have the app open and see messages quickly.",
       "Route complaints and edge cases to a human with full context, so nothing sensitive is handled by a bot.",
     ],
     proof: { label: "See WatBot, my WhatsApp AI platform", href: "/work/watbot" },
@@ -256,7 +263,7 @@ export const industries: Industry[] = [
       },
       {
         q: "How much does e-commerce AI automation cost?",
-        a: "My work runs $50 to $120 per hour, with fixed quotes for well-defined builds. A first automation such as order-status and COD-confirmation flows is often live within a couple of weeks and pays back quickly through recovered sales and fewer failed deliveries.",
+        a: "I quote a fixed price for each well-defined build after a short call. A first automation such as order-status and COD-confirmation flows is often live within a couple of weeks and pays back quickly through recovered sales and fewer failed deliveries.",
       },
     ],
   },
@@ -317,7 +324,7 @@ export const industries: Industry[] = [
       },
       {
         q: "How much does logistics automation cost?",
-        a: "My work runs $50 to $120 per hour, with fixed quotes for well-defined builds. A first automation such as document extraction or automated status replies is often live within a couple of weeks and pays back quickly in hours saved.",
+        a: "I quote a fixed price for each well-defined build after a short call. A first automation such as document extraction or automated status replies is often live within a couple of weeks and pays back quickly in hours saved.",
       },
     ],
   },
@@ -378,7 +385,7 @@ export const industries: Industry[] = [
       },
       {
         q: "How much does it cost to add AI to a SaaS?",
-        a: "My work runs $50 to $120 per hour, with fixed quotes for well-defined features. A focused first AI feature such as RAG search is often a couple of weeks of work, so you can ship and measure it before investing further.",
+        a: "I quote a fixed price for each well-defined build after a short call. A focused first AI feature such as RAG search is often a couple of weeks of work, so you can ship and measure it before investing further.",
       },
     ],
   },
@@ -392,7 +399,7 @@ export const industries: Industry[] = [
     tagline: "Your voice, running at scale",
     intro: [
       "I'm Muhammad Hamd, an AI engineer based in Karachi, Pakistan, and I build the AI systems behind personal brands for creators, coaches, and founders. Building an audience takes consistent content in a real voice, and doing that by hand does not scale while you also run a business.",
-      "I founded SelfBrand.app, an AI personal-branding product that automates roughly 80 percent of content and positioning for founders and professionals. So this is not theory. I build custom versions of exactly this, content pipelines and audience tools trained on your voice, for people who want their own system rather than an off-the-shelf tool.",
+      "I founded SelfBrand.app, an AI personal-branding product for founders and professionals. On my own LinkedIn, using it raised post impressions and views by about 80% while cutting the time I spend on content by about 80%. So this is not theory. I build custom versions of exactly this, content pipelines and audience tools trained on your voice, for people who want their own system rather than an off-the-shelf tool.",
     ],
     useCases: [
       {
@@ -427,7 +434,7 @@ export const industries: Industry[] = [
     faqs: [
       {
         q: "Can you build a custom AI content system for my personal brand?",
-        a: "Yes. I founded SelfBrand.app, which automates roughly 80 percent of content and positioning, and I build custom versions of that for creators, coaches, and founders who want their own system trained on their voice rather than an off-the-shelf tool.",
+        a: "Yes. I founded SelfBrand.app, which on my own LinkedIn raised post impressions by about 80% while cutting my content time by about 80%, and I build custom versions of that for creators, coaches, and founders who want their own system trained on their voice rather than an off-the-shelf tool.",
       },
       {
         q: "Will the content actually sound like me?",
@@ -439,7 +446,7 @@ export const industries: Industry[] = [
       },
       {
         q: "How much does an AI personal-branding system cost?",
-        a: "My work runs $50 to $120 per hour, with fixed quotes for well-defined builds. A first content pipeline is often live within a couple of weeks, and it saves hours every week while keeping your presence consistent.",
+        a: "I quote a fixed price for each well-defined build after a short call. A first content pipeline is often live within a couple of weeks, and it takes the first-draft work off your week. We record how long content takes you today, so you can see the time it actually saves.",
       },
     ],
   },

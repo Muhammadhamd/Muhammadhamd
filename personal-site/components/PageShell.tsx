@@ -148,6 +148,10 @@ export default function PageShell({ children }: { children: React.ReactNode }) {
                 <li><Link href="/ai-automation-middle-east" className={linkCls}>AI Automation in the Middle East</Link></li>
                 <li><Link href="/ai-automation-consultant-uk" className={linkCls}>AI Consultant in the UK</Link></li>
                 <li><Link href="/ai-automation-consultant-usa" className={linkCls}>AI Consultant in the US</Link></li>
+                <li><Link href="/hire-offshore-ai-engineer" className={linkCls}>Hire an Offshore AI Engineer</Link></li>
+                <li><Link href="/ai-automation-europe" className={linkCls}>AI Automation in Europe</Link></li>
+                <li><Link href="/ai-automation-singapore" className={linkCls}>AI Agents in Singapore</Link></li>
+                <li><Link href="/ai-automation-new-zealand" className={linkCls}>AI Automation in New Zealand</Link></li>
               </ul>
             </div>
             <div>
@@ -175,6 +179,17 @@ export default function PageShell({ children }: { children: React.ReactNode }) {
             <Link href="/ai-automation-middle-east" className="no-underline hover:text-[#7c3bed]">Middle East</Link>
             <Link href="/ai-automation-consultant-uk" className="no-underline hover:text-[#7c3bed]">UK</Link>
             <Link href="/ai-automation-consultant-usa" className="no-underline hover:text-[#7c3bed]">US</Link>
+            <Link href="/hire-offshore-ai-engineer" className="no-underline hover:text-[#7c3bed]">Offshore</Link>
+            <Link href="/ai-automation-europe" className="no-underline hover:text-[#7c3bed]">Europe</Link>
+            <Link href="/ai-automation-norway" className="no-underline hover:text-[#7c3bed]">Norway</Link>
+            <Link href="/ai-automation-finland" className="no-underline hover:text-[#7c3bed]">Finland</Link>
+            <Link href="/ai-automation-ireland" className="no-underline hover:text-[#7c3bed]">Ireland</Link>
+            <Link href="/automatisation-ia-france" className="no-underline hover:text-[#7c3bed]">France</Link>
+            <Link href="/ai-automation-austria" className="no-underline hover:text-[#7c3bed]">Austria</Link>
+            <Link href="/ai-automation-czech-republic" className="no-underline hover:text-[#7c3bed]">Czechia</Link>
+            <Link href="/ai-automation-portugal" className="no-underline hover:text-[#7c3bed]">Portugal</Link>
+            <Link href="/ai-automation-singapore" className="no-underline hover:text-[#7c3bed]">Singapore</Link>
+            <Link href="/ai-automation-new-zealand" className="no-underline hover:text-[#7c3bed]">New Zealand</Link>
             <Link href="/services" className="no-underline hover:text-[#7c3bed]">Services</Link>
             <Link href="/blog" className="no-underline hover:text-[#7c3bed]">Blog</Link>
             <Link href="/uses" className="no-underline hover:text-[#7c3bed]">Uses</Link>

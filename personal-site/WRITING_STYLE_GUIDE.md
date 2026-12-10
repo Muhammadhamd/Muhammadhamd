@@ -82,8 +82,23 @@ Follow the `Block[]` format in `lib/blog-types.ts` (`p`, `h2`, `h3`, `ul`, `ol`,
 
 ## 5. Structure of page copy (services / locations / hire-me)
 
-- **Intro paragraph mentions name + title + location in the first ~100 words**
-  ("I'm Muhammad Hamd, an agentic AI engineer based in Karachi, Pakistan…").
+- **Answer first, then introduce yourself (updated Nov 2026).** The first
+  sentence answers the search query directly (what it is, what it costs, what
+  you get). Name and title come in the second sentence. Do not open with
+  "I'm Muhammad Hamd, … based in Karachi": search and AI answer engines judge a
+  page by its opening lines, and 28 pages opening the same way read as
+  boilerplate.
+- **Location only where it helps the reader.** Mention Karachi/Pakistan on
+  Pakistan pages, time-zone sections, and the offshore page. Not in every intro.
+- **One proof per page, matched to the topic.** WatBot for WhatsApp/Gulf,
+  MindKeepr for RAG/enterprise/remote, SelfBrand for MVPs. Do not repeat all of
+  them everywhere.
+- **Pricing lives on /hire-me.** Do not repeat the hourly rate on every page.
+  Project-level cost tables are fine where the page is about cost.
+- **Use the searcher's words in title and H1** (check Search Console queries),
+  and cite external sources (official pricing pages, laws, docs) with real links.
+- Location pages can add `sections` (prose, lists, tables) and `sources` in
+  `lib/locations.ts`; blog posts can use `table` and `sources` blocks.
 - "What this solves" → reader-pain bullets.
 - "What I build" → concrete capabilities, each with the real stack named.
 - A short FAQ (4 Q&A) in the same voice.

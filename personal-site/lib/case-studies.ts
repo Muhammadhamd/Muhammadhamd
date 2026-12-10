@@ -81,11 +81,11 @@ export const caseStudies: CaseStudy[] = [
     stack: ["Go", "whatsmeow", "OpenAI", "React", "WebSockets"],
     highlights: [
       "Core processing engine written from scratch in Go",
-      "Local-first binary — customer data never leaves their machine",
+      "Runs locally, with conversations stored on the business's own machine",
       "Architected for expansion to Instagram & Facebook",
     ],
     overview: [
-      "WatBot is a WhatsApp AI platform I founded that automates customer support end to end. Unlike cloud SaaS competitors, it ships as a secure, local-first compiled binary, so a business's conversations and customer data never leave their own machine.",
+      "WatBot is a WhatsApp AI platform I founded that automates customer support end to end. Unlike cloud SaaS competitors, it ships as a compiled binary that runs on the business's own machine and stores conversations there. Only the message text needed for a reply is sent to the AI model.",
       "I built the core processing engine from scratch in Go using the whatsmeow library for direct integration with the WhatsApp Web protocol, with an OpenAI layer providing context-aware, natural replies. A React dashboard lets users manage conversations and configure bot behavior, and the architecture is ready to expand across the whole Meta ecosystem.",
     ],
   },
@@ -98,7 +98,7 @@ export const caseStudies: CaseStudy[] = [
     year: "2024 – Present",
     tagline: "AI personal branding for busy founders.",
     summary:
-      "A SaaS that uses AI to generate roughly 80% of the work of personal branding — positioning, daily content, and long-term authority strategy — for founders who can't afford a ghostwriter.",
+      "A SaaS that uses AI to draft most of the routine work of personal branding, including positioning, daily content, and a long-term authority plan, so founders who can't afford a ghostwriter review and edit instead of starting from a blank page.",
     logo: "/work-logos/selfbrand logo.png",
     link: "https://selfbrand.app",
     stack: ["Next.js", "OpenAI API", "TypeScript", "Tailwind CSS"],
@@ -108,7 +108,7 @@ export const caseStudies: CaseStudy[] = [
       "Built and shipped solo",
     ],
     overview: [
-      "selfbrand AI is a SaaS I founded and built solo. It uses AI to automate roughly 80% of the work of personal branding — brand positioning, daily content, social presence, and long-term authority strategy — for busy founders, service providers, and professionals.",
+      "selfbrand AI is a SaaS I founded and built solo. It uses AI to draft most of the routine work of personal branding, including brand positioning, daily content, social presence, and a long-term authority plan, so busy founders, service providers, and professionals review and edit rather than write from scratch. On my own LinkedIn, using it raised post impressions and views by about 80% while cutting the time I spend on content by about 80%.",
       "Where generic AI writers stop at a caption, selfbrand adds a deeper layer of personal positioning and strategic brand planning, giving people a consistent, credible presence without the overhead of a ghostwriter or content agency.",
     ],
   },

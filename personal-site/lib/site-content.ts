@@ -23,7 +23,7 @@ export function listSitePages(): PageEntry[] {
   const staticPages: PageEntry[] = [
     { url: "/", title: "Home", summary: "Muhammad Hamd, agentic AI engineer and systems builder in Karachi, Pakistan." },
     { url: "/about", title: "About", summary: "His story: from backend engineer to agentic AI engineer; founder of WatBot and selfbrand AI, full-stack engineer on Asmara.AI." },
-    { url: "/hire-me", title: "Hire Me", summary: "Services, process, availability, and rates; how to hire him." },
+    { url: "/hire-me", title: "Hire Me", summary: "Services, process, availability, and how pricing works; how to hire him." },
     { url: "/contact", title: "Contact", summary: "Email, LinkedIn, and calendar to reach Muhammad Hamd." },
     { url: "/uses", title: "Uses", summary: "His tech stack and the tools he builds with." },
     { url: "/services", title: "Services", summary: "Index of his AI engineering and automation services." },
@@ -40,7 +40,7 @@ export function listSitePages(): PageEntry[] {
 const STATIC_CONTENT: Record<string, string> = {
   "/": "Muhammad Hamd is an agentic AI engineer and systems builder in Karachi, Pakistan. He builds production AI systems, autonomous agents, and workflow automation. Founder of WatBot and selfbrand AI, and full-stack engineer on Asmara.AI. Full-stack AI engineer at MindKeepr in Estonia.",
   "/about": "Muhammad Hamd started in backend engineering at VativeApps, moved into agentic AI at Cubitrek, founded WatBot (a WhatsApp AI platform in Go) and selfbrand AI, worked as a full-stack engineer building Asmara.AI, and now works at MindKeepr in Estonia building RAG pipelines. He believes AI should remove manual work, not add complexity, and ships systems end to end.",
-  "/hire-me": "Hire Muhammad Hamd for agentic AI development, LLM integration, AI workflow automation, CRM automation, WhatsApp AI, and RAG systems. Remote, UTC+5, roughly $50 to $120 per hour with fixed-price options, available for new projects.",
+  "/hire-me": "Hire Muhammad Hamd for agentic AI development, LLM integration, AI workflow automation, CRM automation, WhatsApp AI, and RAG systems. Remote, UTC+5, priced per project with fixed quotes, available for new projects.",
   "/contact": "Reach Muhammad Hamd by email at muhammadhamdali572@gmail.com, on LinkedIn at linkedin.com/in/muhammadhamd, or by booking a call.",
   "/uses": "His stack: Python, Go, TypeScript, LangChain, LangGraph, CrewAI, AutoGen, OpenAI, Anthropic, RAG, pgvector, Pinecone, n8n, PostgreSQL, Docker, Next.js, and React.",
   "/services": "His services: agentic AI development, LLM integration, AI workflow automation, CRM automation, WhatsApp AI automation, RAG and vector search, AI chatbot development, MVP development for startups, n8n development, and full-stack AI development.",
@@ -76,9 +76,19 @@ export function getPageContent(path: string): string | null {
 
   const loc = locations.find((l) => `/${l.slug}` === clean);
   if (loc) {
-    const reasons = loc.reasons.map((r) => `${r.title}: ${r.body}`).join(" ");
+    const reasons = (loc.reasons ?? []).map((r) => `${r.title}: ${r.body}`).join(" ");
+    const sections = (loc.sections ?? [])
+      .map((sec) => {
+        const parts = [
+          ...(sec.body ?? []),
+          ...(sec.list ?? []).map((li) => `- ${li}`),
+          ...(sec.table ? [sec.table.head.join(" | "), ...sec.table.rows.map((r) => r.join(" | "))] : []),
+        ];
+        return `## ${sec.h2}\n${parts.join("\n")}`;
+      })
+      .join("\n\n");
     const faq = loc.faqs.map((f) => `Q: ${f.q}\nA: ${f.a}`).join("\n");
-    return `# ${loc.h1}\n\n${loc.intro.join("\n\n")}\n\nWhy work with me: ${reasons}\n\nFAQ:\n${faq}`;
+    return `# ${loc.h1}\n\n${loc.intro.join("\n\n")}${reasons ? `\n\nWhy work with me: ${reasons}` : ""}${sections ? `\n\n${sections}` : ""}\n\nFAQ:\n${faq}`;
   }
 
   const ind = clean.match(/^\/ai-for\/(.+)$/);

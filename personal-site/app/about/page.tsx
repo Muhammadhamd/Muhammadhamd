@@ -112,7 +112,7 @@ export default function AboutPage() {
             an OpenAI-powered conversational layer and a React dashboard, distributed
             as a local-first binary. I founded{" "}
             <strong className="text-zinc-900">selfbrand AI</strong>, a SaaS that
-            automates roughly 80% of personal-branding content for founders and
+            drafts the routine personal-branding content for founders and
             professionals using LLMs. I also worked as a full-stack engineer
             building{" "}
             <strong className="text-zinc-900">Asmara.AI</strong>, an AI-native

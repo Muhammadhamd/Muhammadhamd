@@ -87,7 +87,7 @@ function estimateReadMinutes(body: Block[]): number {
   let n = 0;
   for (const b of body) {
     if ("text" in b) n += words(b.text);
-    else if ("items" in b) n += b.items.reduce((a, it) => a + words(it), 0);
+    else if (b.t === "ul" || b.t === "ol") n += b.items.reduce((a, it) => a + words(it), 0);
   }
   return Math.max(1, Math.round(n / 200));
 }

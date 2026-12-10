@@ -16,6 +16,10 @@ export type Block =
   | { t: "ol"; items: string[] }
   | { t: "code"; code: string }
   | { t: "quote"; text: string }
+  // Data table. The first cell of each row is rendered as a row header.
+  | { t: "table"; head: string[]; rows: string[][]; caption?: string }
+  // Cited external sources, rendered as a list of outbound links.
+  | { t: "sources"; items: { label: string; href: string }[] }
   // Named inline SVG diagram, rendered server-side. `alt` is a full plain-text
   // description (used as aria-label and as sr-only text, so AI crawlers that
   // extract text without rendering CSS still get the diagram's content).

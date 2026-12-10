@@ -16,7 +16,7 @@ export const pakistanPosts: Post[] = [
     body: [
       { t: "p", text: "Pakistan rarely comes up first when people talk about AI engineering, and that is starting to feel outdated. I build production AI systems from Karachi for clients around the world, so this is a view from inside the scene rather than a view from a slide deck. Here is where AI engineering in Pakistan actually stands, what is working, and what still holds it back." },
       { t: "h2", text: "A strong engineering foundation" },
-      { t: "p", text: "Pakistan has a deep pool of software engineers and one of the largest freelance economies in the world. That foundation matters, because good AI engineering is mostly good software engineering. The people who can build reliable backends, clean APIs, and solid systems are exactly the people who can build dependable AI systems once they move into the field, and many are making that move." },
+      { t: "p", text: "Pakistan has a deep pool of software engineers and a large freelance community that already works with clients abroad. That foundation matters, because good AI engineering is mostly good software engineering. The people who can build reliable backends, clean APIs, and solid systems are exactly the people who can build dependable AI systems once they move into the field, and many are making that move." },
       { t: "h2", text: "The shift from services to AI products" },
       { t: "p", text: "For years the local industry leaned heavily on outsourced development and services. The interesting shift now is toward building AI-native products. Founders here are creating real tools rather than only delivering client work, and that changes the kind of engineering being practiced, from one-off builds toward systems that have to run and scale. My own products, WatBot and selfbrand AI, came out of exactly that shift." },
       { t: "h2", text: "Where the opportunity is" },
@@ -59,7 +59,7 @@ export const pakistanPosts: Post[] = [
       { t: "h2", text: "The time-zone advantage" },
       { t: "p", text: "Time zone is often raised as a downside and is usually an advantage. Pakistan sits at UTC+5, which overlaps European mornings and US evenings. That gives you real working hours together for calls and reviews, and it also means work can progress while your team sleeps. Handled well, the offset is a feature, not a problem." },
       { t: "h2", text: "The cost-versus-quality math" },
-      { t: "p", text: "Senior AI engineers in Pakistan typically work in the range of $50 to $120 per hour, against $150 to $250 for comparable US rates. That is not a quality discount, it is a cost-of-living difference. For a startup, the same tier of engineering at a lower rate means a longer runway and more shipped per dollar. The math is simple and it is real." },
+      { t: "p", text: "Senior AI engineers in Pakistan usually cost less than a comparable hire in the US, where a higher salary plus benefits and recruiting costs apply. The gap comes mostly from cost of living rather than skill, so the useful question is not where an engineer lives but what they have shipped. For a startup, proven work at a lower rate means a longer runway." },
       { t: "h2", text: "The communication question" },
       { t: "p", text: "Clear communication matters more than location, and English is widely spoken in Pakistan's tech sector. What you should actually screen for is whether someone explains technical trade-offs clearly, gives honest timelines, and integrates with your team through reviews and documentation. Those habits, not geography, decide whether a remote hire works out." },
       { t: "h2", text: "What to look for either way" },
@@ -70,7 +70,7 @@ export const pakistanPosts: Post[] = [
       { q: "Why hire an AI engineer from Pakistan?", a: "Strong engineering talent, a time zone that overlaps both Europe and the US, and rates that are competitive for the same quality of work. For founders who want AI systems built well without US-level cost, it is a genuine advantage." },
       { q: "Is the quality of AI engineers in Pakistan good?", a: "It depends on the individual, as it does everywhere. Pakistan has a deep engineering base, and engineers who have shipped real production systems produce work that stands next to anyone's. Judge by shipped work, not by country." },
       { q: "What about the time-zone difference?", a: "Pakistan is at UTC+5, which overlaps European mornings and US evenings, giving real hours for calls and reviews while also letting work progress while your team sleeps. Managed well, the offset is an advantage." },
-      { q: "How much do Pakistani AI engineers charge?", a: "Senior work typically runs $50 to $120 per hour, compared with roughly $150 to $250 for US rates at the same quality tier. The difference reflects cost of living, not a quality discount." },
+      { q: "How much do Pakistani AI engineers charge?", a: "It depends on the engineer and the scope. It is usually lower than the full cost of a comparable US hire, mainly because of cost of living, so judge candidates on shipped work rather than on rate alone." },
     ],
     related: [
       { label: "Hire an AI engineer in Pakistan", href: "/ai-engineer-pakistan" },

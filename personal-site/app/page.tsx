@@ -76,7 +76,6 @@ export default function Page() {
         founder: [
           { "@type": "Organization", name: "WatBot", url: "https://watbot.store" },
           { "@type": "Organization", name: "selfbrand AI", url: "https://selfbrand.app" },
-          { "@type": "Organization", name: "Asmara.AI", url: "https://asmara.ai" },
         ],
       },
       {
@@ -92,6 +91,7 @@ export default function Page() {
           "@id": "https://hamdali.com/#website",
           url: "https://hamdali.com",
           name: "Muhammad Hamd",
+          alternateName: ["hamdali", "hamdali.com"],
           publisher: { "@id": "https://hamdali.com/#person" },
         },
         about: { "@id": "https://hamdali.com/#person" },

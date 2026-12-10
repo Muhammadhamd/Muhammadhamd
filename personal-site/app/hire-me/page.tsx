@@ -59,11 +59,11 @@ const stack = [
 const availability = [
   { icon: <Clock size={18} />, title: "Start within days", body: "Remote and on UTC+5, overlapping EU mornings and US evenings." },
   { icon: <Globe size={18} />, title: "Global clients", body: "Founders, CTOs, and teams across the US, EU, and MENA." },
-  { icon: <Check size={18} />, title: "Flexible engagements", body: "Project-based or hourly ($50 to $120). Fixed quotes for clear scope." },
+  { icon: <Check size={18} />, title: "Flexible engagements", body: "Project-based, with a fixed quote agreed before work starts." },
 ];
 
 const faqs: Faq[] = [
-  { q: "What's your rate?", a: "Engagements are scoped per project. As a guide, rates fall between $50 and $120 per hour depending on scope and timeline, with fixed-price options for well-defined builds. Reach out with your project and I'll send a clear quote." },
+  { q: "How do you price projects?", a: "Every engagement is scoped per project. After a short call I send a fixed quote, and larger projects are split into fixed-price milestones. Reach out with your project and I'll send a clear quote." },
   { q: "How fast can you start?", a: "I can typically begin within a few days of agreeing scope. For urgent work, I'll tell you honestly whether I can hit your timeline before we commit." },
   { q: "What's your process?", a: "Discovery, then architecture, then iterative build with frequent demos, then ship and harden for production. You stay in the loop the entire time and see working software early." },
   { q: "Can you work with my existing team?", a: "Yes. I regularly integrate with in-house engineering teams through code reviews, shared repos, and clear documentation, so your team can own the system after handoff." },
@@ -191,7 +191,7 @@ export default function HireMePage() {
 
       {/* Availability */}
       <section className="mt-20">
-        <SectionHeader kicker="Working together" title="Availability & rates" />
+        <SectionHeader kicker="Working together" title="Availability & pricing" />
         <div className="mt-7 grid gap-5 sm:grid-cols-3">
           {availability.map((a, i) => (
             <FeatureCard key={a.title} index={i} icon={a.icon} title={a.title}>

@@ -19,13 +19,13 @@ export const services: Service[] = [
   {
     slug: "agentic-ai-development",
     name: "Agentic AI Development",
-    metaTitle: "Hire an Agentic AI Engineer | Muhammad Hamd",
+    metaTitle: "AI Agent Development Services | Hire an Agentic AI Engineer | Muhammad Hamd",
     metaDescription:
       "Custom agentic AI systems built by Muhammad Hamd: autonomous agents that plan, use tools, and execute multi-step work with LangChain, LangGraph, CrewAI, and AutoGen.",
     h1: "Agentic AI Development",
     tagline: "Autonomous systems that do the work",
     intro:
-      "I'm Muhammad Hamd, an agentic AI engineer based in Karachi, Pakistan, and I build production-ready agentic AI systems for founders and teams worldwide. Agentic AI goes beyond a chatbot, because it is software that reasons across steps, calls tools and APIs, keeps memory, and completes real work on its own. I design and ship these systems end to end, from the planning layer through the production hardening that makes them reliable.",
+      "Agentic AI is software that plans across steps, calls your tools and APIs, remembers context, and finishes real work on its own, such as researching a lead, updating a CRM, or resolving a support ticket. I'm Muhammad Hamd, an agentic AI engineer in Karachi, Pakistan, and I design and ship these AI agents end to end for founders and teams, from the planning layer through the guardrails, evaluation, and monitoring that make them safe to run in production.",
     solves: [
       "Manual, multi-step workflows that eat your team's hours every week",
       "Tasks that need judgment and tool use, not just a single LLM call",
@@ -78,13 +78,13 @@ export const services: Service[] = [
   {
     slug: "llm-integration",
     name: "LLM Integration",
-    metaTitle: "Hire an LLM Engineer for Your Product | Muhammad Hamd",
+    metaTitle: "LLM Integration Services for Your Product | Muhammad Hamd",
     metaDescription:
       "Add LLMs to your product the right way. Muhammad Hamd is a freelance LLM engineer who integrates OpenAI, Anthropic, and open-source models with RAG, prompt engineering, orchestration, and cost control.",
-    h1: "LLM Integration",
+    h1: "LLM Integration Services",
     tagline: "LLMs wired into your product, properly",
     intro:
-      "I'm Muhammad Hamd, an AI engineer from Karachi, Pakistan, and I integrate large language models into real products for companies worldwide. Adding an LLM is easy to prototype and hard to get right in production, because latency, cost, hallucinations, and reliability all bite. I handle the full integration, which covers model selection, RAG, prompt and context engineering, orchestration, evaluation, and the cost and fallback controls that keep it dependable.",
+      "LLM integration means adding a large language model such as GPT or Claude to your product so it works for real users: grounded in your data, returning structured output your code can use, and staying fast and affordable at scale. I'm Muhammad Hamd, an AI engineer in Karachi, Pakistan, and I handle the full integration, which covers model selection, RAG, prompt and context engineering, evaluation, and the cost and fallback controls that keep it dependable after launch.",
     solves: [
       "An LLM prototype that works in a demo but breaks or costs too much in production",
       "Hallucinated answers because the model isn't grounded in your data",
@@ -126,7 +126,7 @@ export const services: Service[] = [
       },
       {
         q: "How do you control LLM costs?",
-        a: "Through model routing that sends easy tasks to cheaper models, plus caching, prompt compression, output limits, and monitoring. Together these usually cut spend significantly without hurting quality.",
+        a: "Through model routing that sends easy tasks to cheaper models, plus caching, prompt compression, output limits, and monitoring. Each lever removes a specific cost: routing stops you paying top-model prices for simple requests, and caching stops you paying twice for the same answer. How much you save depends on your traffic mix, so I measure cost per request before and after.",
       },
       {
         q: "Can you integrate an LLM into an existing codebase?",
@@ -143,7 +143,7 @@ export const services: Service[] = [
     h1: "AI Workflow Automation",
     tagline: "Manual operations, automated reliably",
     intro:
-      "I'm Muhammad Hamd, an AI automation engineer based in Karachi, Pakistan, and I build workflow automation for businesses worldwide. Most teams still move data by hand between tools, chase follow-ups, and copy-paste reports. I replace that repetitive digital work with AI-driven pipelines using n8n, Make, and custom Python, and these pipelines are reliable, observable, and built to keep running while you sleep.",
+      "AI workflow automation replaces the repetitive digital work your team does by hand, such as moving data between tools, chasing follow-ups, and building reports, with pipelines that run on their own and use AI where judgment is needed. I'm Muhammad Hamd, an AI automation engineer in Karachi, Pakistan, and I build these pipelines with n8n, Make, and custom Python so they are reliable, observable, and easy for your team to change.",
     solves: [
       "Hours lost every week to copy-paste work between apps and spreadsheets",
       "Manual follow-ups, data entry, and reporting that should run themselves",
@@ -202,7 +202,7 @@ export const services: Service[] = [
     h1: "Automate Your CRM with Custom AI Systems",
     tagline: "Your CRM, working on autopilot",
     intro:
-      "I'm Muhammad Hamd, an AI engineer based in Karachi, Pakistan, and I build AI-powered CRM automation for sales and revenue teams worldwide. If you are searching for a CRM automation engineer who works with AI, that is exactly what I do. Your CRM holds the data but still needs people to score leads, write follow-ups, enrich records, and pull reports. I connect AI to HubSpot, Salesforce, Pipedrive, and GoHighLevel so those tasks happen automatically, accurately, and at scale.",
+      "CRM automation with AI means your CRM scores leads, enriches records, drafts follow-ups, and reports on the pipeline without someone doing it by hand every afternoon. I'm Muhammad Hamd, an AI engineer in Karachi, Pakistan, who builds this for sales and revenue teams, and I connect AI to HubSpot, Salesforce, Pipedrive, Zoho, and GoHighLevel so those tasks happen automatically and accurately.",
     solves: [
       "Reps spending selling time on manual data entry and follow-up writing",
       "Leads going cold because follow-ups are slow or inconsistent",
@@ -255,13 +255,13 @@ export const services: Service[] = [
   {
     slug: "whatsapp-ai-automation",
     name: "WhatsApp AI Automation",
-    metaTitle: "WhatsApp AI Automation in Pakistan | Muhammad Hamd",
+    metaTitle: "WhatsApp AI Automation & Chatbot Development | Muhammad Hamd",
     metaDescription:
       "Conversational WhatsApp AI automation for support and sales, built by Muhammad Hamd, creator of WatBot, a WhatsApp AI platform written in Go with OpenAI. Strong demand across Pakistan and MENA.",
     h1: "WhatsApp AI Automation",
     tagline: "AI that talks to your customers on WhatsApp",
     intro:
-      "I'm Muhammad Hamd, an AI engineer based in Karachi, Pakistan, and I am the founder of WatBot, a WhatsApp AI automation platform. WhatsApp is where customers in Pakistan, MENA, and South Asia actually message businesses, and most of that is still answered by hand. I build conversational AI that handles support and sales on WhatsApp automatically, using the exact stack behind WatBot, which is a Go engine, the whatsmeow protocol library, and OpenAI-powered conversation.",
+      "WhatsApp AI automation answers your customers on WhatsApp around the clock, qualifies leads, books appointments, and hands the conversation to a person when it should. I'm Muhammad Hamd, an AI engineer in Karachi, Pakistan, and the founder of WatBot, a WhatsApp AI platform I built and run, and I build the same kind of conversational AI for businesses in Pakistan, the Gulf, and beyond, on the official WhatsApp Business API or a custom engine depending on your volume.",
     solves: [
       "Support teams manually answering the same WhatsApp questions all day",
       "Slow response times that lose sales and frustrate customers",
@@ -320,7 +320,7 @@ export const services: Service[] = [
     h1: "RAG & Vector Search Systems",
     tagline: "Grounded answers from your own data",
     intro:
-      "I'm Muhammad Hamd, an AI engineer from Karachi, Pakistan, and I build retrieval-augmented generation (RAG) and vector search systems for technical teams worldwide. If your AI needs to answer from your documents, knowledge base, or product data accurately and with sources, then you need real retrieval rather than a bigger prompt. I design RAG pipelines end to end, which covers chunking, embeddings, vector storage, retrieval tuning, and evaluation, using Pinecone, FAISS, Weaviate, or pgvector.",
+      "A RAG system lets an AI answer from your own documents, knowledge base, or product data, accurately and with sources, instead of guessing from what the model happened to learn. I'm Muhammad Hamd, an AI engineer in Karachi, Pakistan, and I build retrieval-augmented generation and vector search end to end, which covers chunking, embeddings, vector storage, retrieval tuning, and evaluation, using pgvector, Pinecone, FAISS, or Weaviate.",
     solves: [
       "AI that hallucinates because it isn't grounded in your real data",
       "Search that returns irrelevant chunks and poor answers",
@@ -373,13 +373,13 @@ export const services: Service[] = [
   {
     slug: "ai-chatbot-development",
     name: "AI Chatbot Development",
-    metaTitle: "Hire an AI Chatbot Developer | Muhammad Hamd",
+    metaTitle: "AI Chatbot Development Services | Custom Chatbot Developer | Muhammad Hamd",
     metaDescription:
       "Custom AI chatbot development by the founder of WatBot. Support and sales chatbots grounded in your data with RAG, deployed on your website, WhatsApp, or app.",
-    h1: "Custom AI Chatbot Development",
+    h1: "Custom AI Chatbot Development Services",
     tagline: "Chatbots that answer from your data, not guesses",
     intro:
-      "I'm Muhammad Hamd, an AI engineer based in Karachi, Pakistan, and I founded WatBot, a WhatsApp AI platform for customer support. I build custom AI chatbots for businesses worldwide, which means bots grounded in your real data through RAG rather than a thin wrapper over a prompt. I handle the full build, from conversation design and knowledge grounding to deployment on your website, WhatsApp, or app, plus the monitoring that keeps answers accurate in production.",
+      "A custom AI chatbot answers your customers from your real data, on your website, WhatsApp, or app, and hands off to your team when it should, which an off-the-shelf FAQ widget cannot do reliably. I'm Muhammad Hamd, an AI engineer in Karachi, Pakistan, and the founder of WatBot, a WhatsApp AI platform, and I handle the full chatbot build, from conversation design and RAG grounding to deployment and the monitoring that keeps answers accurate in production.",
     solves: [
       "Support teams answering the same questions by hand all day",
       "Off-the-shelf bots that can't answer questions about your product or policies",
@@ -413,7 +413,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: "How much does custom AI chatbot development cost?",
-        a: "It depends on channels, integrations, and how much knowledge grounding the bot needs. My work runs $50 to $120 per hour, and I quote fixed prices for well-defined builds. Tell me your use case and I will send a clear quote.",
+        a: "It depends on channels, integrations, and how much knowledge grounding the bot needs. I price each build after a short call and send a fixed quote before work starts.",
       },
       {
         q: "Why build a custom chatbot instead of using an off-the-shelf tool?",
@@ -438,7 +438,7 @@ export const services: Service[] = [
     h1: "MVP Development for Startups",
     tagline: "From idea to a working product, in weeks",
     intro:
-      "I'm Muhammad Hamd, a full-stack and AI engineer based in Karachi, Pakistan, and I build MVPs for founders who need a real product rather than a prototype. I have shipped my own products solo, including SelfBrand.app and WatBot, and engineered AI products such as Asmara.AI, so I make the same calls a founder makes: what to build now, what to keep manual, and what to cut. I build with Next.js, Node.js, Python, and PostgreSQL, and I add AI where it earns its place rather than as a sticker on the landing page.",
+      "An MVP should be a real product that real users can pay for, built in weeks, with only the features that test your idea. I'm Muhammad Hamd, a full-stack and AI engineer in Karachi, Pakistan, and I have shipped my own products solo, including SelfBrand.app and WatBot, so I make the same calls a founder makes: what to build now, what to keep manual, and what to cut. I build with Next.js, Node.js, Python, and PostgreSQL, and I add AI where it earns its place.",
     solves: [
       "An idea and maybe designs, but no technical co-founder to build it",
       "Agency quotes that cost more and take longer than your runway allows",
@@ -472,11 +472,11 @@ export const services: Service[] = [
     faqs: [
       {
         q: "How long does MVP development take?",
-        a: "Most MVPs I build take four to eight weeks depending on scope. The biggest factor is how disciplined we are about cutting features, and I will push you to cut, because a smaller product launched sooner teaches you more than a bigger one launched late.",
+        a: "It depends on scope, and we agree the timeline when we define the first version. The biggest factor is how disciplined we are about cutting features, and I will push you to cut, because a smaller product launched sooner teaches you more than a bigger one launched late.",
       },
       {
         q: "How much does it cost to build an MVP?",
-        a: "It depends on scope, but my rate is $50 to $120 per hour and I quote fixed prices for well-defined builds. That usually lands well below US agency quotes for the same product, because you are paying one senior engineer rather than an agency's overhead.",
+        a: "It depends on scope, and I quote a fixed price once the first version is defined. You pay for one senior engineer's time on a defined scope, without account management or a team layer, which keeps the quote tied directly to the work.",
       },
       {
         q: "Can you build an AI MVP?",
@@ -491,13 +491,13 @@ export const services: Service[] = [
   {
     slug: "n8n-automation",
     name: "n8n Development",
-    metaTitle: "Hire an n8n Developer & Expert | Muhammad Hamd",
+    metaTitle: "Hire an n8n Expert & n8n Developer | Muhammad Hamd",
     metaDescription:
       "Hire an n8n developer who builds automation that holds up in production. Workflow design, self-hosted n8n setup, custom API integrations, and AI steps.",
     h1: "Hire an n8n Developer",
     tagline: "n8n workflows that hold up in production",
     intro:
-      "I'm Muhammad Hamd, an automation engineer based in Karachi, Pakistan, and I build and maintain n8n workflows for businesses worldwide. n8n is my daily tool for AI workflow automation, and the difference between a weekend n8n experiment and a workflow your business depends on is error handling, monitoring, and clean design. I do the full job, which covers designing workflows, self-hosting n8n properly, building custom integrations, and adding LLM steps that give your automations judgment.",
+      "Hiring an n8n developer makes sense when your automations need to run reliably for a business, not just work once in a test. I'm Muhammad Hamd, an automation engineer in Karachi, Pakistan, who uses n8n every day, and I design workflows, self-host n8n properly, build custom integrations, and add LLM steps, with the error handling and monitoring that separate a weekend experiment from a workflow your business depends on.",
     solves: [
       "Workflows someone built once that now break silently and nobody can fix",
       "An n8n instance on a starter server that falls over as volume grows",
@@ -543,7 +543,7 @@ export const services: Service[] = [
       },
       {
         q: "What does it cost to hire an n8n developer?",
-        a: "My work runs $50 to $120 per hour, with fixed prices for well-defined workflow builds. A focused automation is often live within days to a couple of weeks, so the typical project is small compared to the hours it saves.",
+        a: "I quote a fixed price for each well-defined build after a short call. A focused automation is often live within days to a couple of weeks. Before we start, we note how long the task takes your team today, so you can compare that against the build cost.",
       },
     ],
   },
@@ -556,7 +556,7 @@ export const services: Service[] = [
     h1: "AI Visibility Audit",
     tagline: "Ranking on Google is not the same as being cited by AI",
     intro:
-      "I'm Muhammad Hamd, a full-stack and AI engineer based in Karachi, Pakistan, and I audit and fix why products are invisible to AI platforms even when they rank fine on Google. I ran this exact audit on my own site, hamdali.com, using AI-assisted tooling, and found real gaps, including structured data that looked correct in the code but resolved as an empty, dangling reference on every page except the homepage. I fix the same class of problem for other builders, from the schema and rendering layer up to how consistently your brand appears across the web.",
+      "An AI visibility audit finds out why ChatGPT, Perplexity, Gemini, and Google's AI answers do not mention your product, even when you rank on Google, and fixes the causes. I'm Muhammad Hamd, a full-stack and AI engineer in Karachi, Pakistan, and I ran this exact audit on my own site, hamdali.com, where I found structured data that looked correct in the code but resolved as an empty reference on every page except the homepage. I fix the same class of problem for other builders, from schema and rendering up to how consistently your brand appears across the web.",
     solves: [
       "Your product ranks on Google, but ChatGPT, Perplexity, and Claude have never heard of it",
       "Structured data that looks right in the code but is broken or incomplete on the actual page",
@@ -615,7 +615,7 @@ export const services: Service[] = [
     h1: "Full-Stack AI Development",
     tagline: "The whole product, not just the model",
     intro:
-      "I'm Muhammad Hamd, a full-stack and AI engineer based in Karachi, Pakistan, and I build complete products end to end. Most AI engineers can wire up a model but cannot ship the product around it, and most full-stack developers bolt AI on as an afterthought. I do both, because I have built AI into my own products such as SelfBrand.app, engineered AI products such as Asmara.AI, and I engineer full production stacks at MindKeepr in Estonia. I work in Next.js, Node.js, Python, and PostgreSQL, from the database to the interface.",
+      "A full-stack AI developer builds the whole product around the model: the database, the API, the interface, and the AI features, so nothing gets lost between separate contractors. I'm Muhammad Hamd, a full-stack AI developer in Karachi, Pakistan, and I do both sides, because I have built AI into my own products such as SelfBrand.app, engineered AI products such as Asmara.AI, and I build production stacks at MindKeepr in Estonia. I work in Next.js, Node.js, Python, and PostgreSQL.",
     solves: [
       "Needing one engineer who can build the frontend, backend, and the AI inside it",
       "Handing an AI feature to a full-stack team that has never shipped one in production",
